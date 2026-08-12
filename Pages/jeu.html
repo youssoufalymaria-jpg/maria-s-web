@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jeu - Maria's web</title>
+
+    <!-- Polices -->
+    <link href="https://fonts.googleapis.com/css2?family=Lora&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+
+    <!-- Icônes -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../style/jeu.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         EN-TÊTE
+         ========================= -->
+
+    <header class="header">
+
+        <h1>Jeu</h1>
+
+        <div class="logo">M.Y</div>
+
+    </header>
+
+
+    <hr>
+
+
+    <!-- =========================
+         PRÉSENTATION
+         ========================= -->
+
+    <section class="intro">
+
+        <h2>CASSE-BRIQUES</h2>
+
+        <p>
+            Un jeu, un nom, un passe-temps, ici c'est CASSE-BRIQUES.
+        </p>
+
+    </section>
+
+
+    <!-- =========================
+         SCORE / VIES
+         ========================= -->
+
+    <div id="info">
+
+        <span>
+            Score :
+            <span id="score">0</span>
+        </span>
+
+        <span>
+            Vies :
+            <span id="lives">3</span>
+        </span>
+
+    </div>
+
+
+    <!-- =========================
+         JEU
+         ========================= -->
+
+    <canvas
+        id="gameCanvas"
+        width="800"
+        height="500">
+    </canvas>
+
+
+    <!-- =========================
+         BOUTON PAUSE
+         ========================= -->
+
+    <button id="pauseButton" style="display:none;">
+        Pause
+    </button>
+
+
+    <!-- =========================
+         BOUTON REJOUER
+         ========================= -->
+
+    <button id="restart" style="display:none;">
+        Rejouer
+    </button>
+
+
+    <!-- =========================
+         RÉSEAUX / CONTACT
+         ========================= -->
+
+    <div class="quick-contact">
+
+        <a href="https://www.instagram.com/maria_ysfl/" target="_blank" class="contact-box">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="https://www.facebook.com/maria.ysfl/" target="_blank" class="contact-box">
+            <i class="fa-brands fa-facebook-f"></i>
+        </a>
+
+        <a href="https://wa.me/261328185632" target="_blank" class="contact-box">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+
+        <a href="mailto:youssoufalymaria@gmail.com"
+           class="contact-box">
+
+            <i class="fa-solid fa-envelope"></i>
+
+        </a>
+
+        <a href="tel:+261328185632"
+           class="contact-box">
+
+            <i class="fa-solid fa-phone"></i>
+
+        </a>
+
+    </div>
+
+
+    <!-- =========================
+         NAVIGATION
+         ========================= -->
+
+    <nav class="navigation">
+
+        <a href="musiques.html"
+           class="previous">
+
+            ←
+
+        </a>
+
+
+        <a href="accueil.html"
+           class="home">
+
+            <i class="fa-solid fa-house"></i>
+
+        </a>
+
+
+        <div class="nav-space"></div>
+
+    </nav>
+
+
+    <!-- =========================
+         JAVASCRIPT
+         ========================= -->
+
+    <script src="jeu.js"></script>
+
+</body>
+
+</html>

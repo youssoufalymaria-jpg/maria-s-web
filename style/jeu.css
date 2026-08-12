@@ -1,0 +1,448 @@
+/* ==================================================
+   PAGE JEU - MARIA YOUSSOUFALY
+   ================================================== */
+
+
+/* =========================
+   STYLE GÉNÉRAL
+   ========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+
+    min-height: 100vh;
+
+    padding-bottom: 150px;
+
+    background: #071525;
+
+    color: white;
+
+    font-family: "Lora", serif;
+
+    text-align: center;
+
+    position: relative;
+}
+
+
+/* =========================
+   EN-TÊTE
+   ========================= */
+
+.header {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 35px 70px 25px;
+}
+
+
+.header h1 {
+
+    margin: 0;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 30px;
+
+    font-weight: 600;
+
+    letter-spacing: 2px;
+}
+
+
+/* =========================
+   M.Y
+   ========================= */
+
+.logo {
+
+    font-family: "Brush Script MT", cursive;
+
+    font-size: 65px;
+
+    font-weight: normal;
+
+    line-height: 1;
+
+    color: white;
+
+    transition: 0.3s;
+}
+
+
+.logo:hover {
+
+    text-shadow:
+
+        0 0 8px rgba(255, 255, 255, 0.5),
+
+        0 0 18px rgba(160, 185, 210, 0.4);
+}
+
+
+/* =========================
+   LIGNE
+   ========================= */
+
+hr {
+
+    width: 90%;
+
+    margin: 0 auto;
+
+    border: none;
+
+    border-top: 1px solid #526978;
+}
+
+
+/* =========================
+   INTRO
+   ========================= */
+
+.intro {
+
+    margin-top: 35px;
+
+    margin-bottom: 20px;
+}
+
+
+.intro h2 {
+
+    margin-bottom: 10px;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 26px;
+
+    letter-spacing: 2px;
+}
+
+
+.intro p {
+
+    font-family: "Lora", serif;
+
+    font-size: 14px;
+
+    color: #d7e0e8;
+}
+
+
+/* =========================
+   SCORE / VIES
+   ========================= */
+
+#info {
+
+    width: 800px;
+
+    margin: 20px auto;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    font-family: "Lora", serif;
+
+    font-size: 17px;
+
+    color: #d7e0e8;
+}
+
+
+/* =========================
+   CANVAS
+   ========================= */
+
+canvas {
+
+    display: block;
+
+    margin: 0 auto;
+
+    background: #02070d;
+
+    border: 2px solid #526978;
+
+    box-shadow:
+
+        0 0 10px rgba(110, 145, 165, 0.20),
+
+        0 0 25px rgba(70, 100, 120, 0.12);
+
+    cursor: pointer;
+}
+
+
+/* =========================
+   BOUTONS
+   ========================= */
+
+#pauseButton,
+#restart {
+
+    margin-top: 20px;
+
+    padding: 11px 28px;
+
+    background: #172b3e;
+
+    color: #E1E8ED;
+
+    border: 1px solid #8296A6;
+
+    border-radius: 2px;
+
+    font-family: "Lora", serif;
+
+    font-size: 14px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+
+#pauseButton:hover,
+#restart:hover {
+
+    background: #263f57;
+
+    border-color: #C7D5DE;
+
+    box-shadow:
+
+        0 0 8px rgba(210, 225, 240, 0.55),
+
+        0 0 20px rgba(150, 180, 210, 0.35);
+
+    transform: translateY(-2px);
+}
+
+
+/* ==================================================
+   RÉSEAUX
+   ================================================== */
+
+.quick-contact {
+
+    position: absolute;
+
+    right: 115px;
+
+    bottom: 45px;
+
+    display: flex;
+
+    gap: 10px;
+}
+
+
+/* =========================
+   CASES
+   ========================= */
+
+.contact-box {
+
+    width: 44px;
+
+    height: 44px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border: 1px solid #526978;
+
+    background: transparent;
+
+    color: #8296A6;
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+
+.contact-box i {
+
+    font-size: 18px;
+
+    color: #8296A6;
+
+    transition: 0.3s ease;
+}
+
+
+.contact-box:hover {
+
+    border-color: #C7D5DE;
+
+    box-shadow:
+
+        0 0 7px rgba(190, 210, 220, 0.35),
+
+        0 0 15px rgba(110, 145, 165, 0.25);
+
+    transform: translateY(-2px);
+}
+
+
+.contact-box:hover i {
+
+    color: #E1E8ED;
+
+    text-shadow:
+
+        0 0 6px rgba(200, 220, 230, 0.45),
+
+        0 0 14px rgba(120, 155, 175, 0.25);
+}
+
+
+/* ==================================================
+   NAVIGATION
+   ================================================== */
+
+.navigation {
+
+    position: absolute;
+
+    left: 140px;
+
+    right: 115px;
+
+    bottom: -65px;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr 1fr;
+
+    align-items: center;
+}
+
+
+/* =========================
+   PRÉCÉDENT
+   ========================= */
+
+.previous {
+
+    width: 45px;
+
+    height: 45px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    justify-self: start;
+
+    font-family: "Lora", serif;
+
+    font-size: 28px;
+
+    color: #8296A6;
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+
+.previous:hover {
+
+    color: #E1E8ED;
+
+    text-shadow:
+
+        0 0 6px rgba(200, 220, 230, 0.45),
+
+        0 0 14px rgba(120, 155, 175, 0.25);
+
+    transform: scale(1.12);
+}
+
+
+/* =========================
+   ACCUEIL
+   ========================= */
+
+.home {
+
+    width: 46px;
+
+    height: 46px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    justify-self: center;
+
+    border: 1px solid #526978;
+
+    border-radius: 50%;
+
+    color: #8296A6;
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+
+.home i {
+
+    font-size: 18px;
+
+    transition: 0.3s ease;
+}
+
+
+.home:hover {
+
+    border-color: #C7D5DE;
+
+    color: #E1E8ED;
+
+    box-shadow:
+
+        0 0 7px rgba(190, 210, 220, 0.35),
+
+        0 0 15px rgba(110, 145, 165, 0.25);
+
+    transform: scale(1.08);
+}
+
+
+.home:hover i {
+
+    color: #E1E8ED;
+
+    text-shadow:
+
+        0 0 6px rgba(200, 220, 230, 0.45),
+
+        0 0 14px rgba(120, 155, 175, 0.25);
+}

@@ -1,0 +1,456 @@
+/* ========================= */
+/*       PAGE GENERALE       */
+/* ========================= */
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    background: #0A1622;
+    color: #C5D0D9;
+
+    font-family: "Lora", serif;
+}
+
+
+/* ========================= */
+/*            M.Y            */
+/* ========================= */
+
+.logo {
+    position: absolute;
+
+    top: 45px;
+    right: 75px;
+}
+
+.logo p {
+    margin: 0;
+
+    font-family: "Brush Script MT", cursive;
+
+    font-size: 58px;
+    font-style: italic;
+
+    color: #AEBCC7;
+
+    line-height: 0.8;
+
+    transition: 0.3s ease;
+}
+
+
+/* Le Y descend */
+
+.logo p span {
+    position: relative;
+    top: 12px;
+}
+
+
+/* Effet lumineux */
+
+.logo p:hover {
+    color: #E1E8ED;
+
+    text-shadow:
+        0 0 6px rgba(190, 210, 220, 0.5),
+        0 0 15px rgba(130, 160, 180, 0.25);
+}
+
+
+/* ========================= */
+/*           TITRE           */
+/* ========================= */
+
+header {
+    position: absolute;
+
+    top: 55px;
+    left: 140px;
+
+    width: calc(100% - 280px);
+}
+
+header h1 {
+    margin: 0;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 30px;
+    font-weight: 400;
+
+    color: #C8D3DC;
+}
+
+
+/* Ligne séparatrice */
+
+.line {
+    width: 100%;
+
+    height: 1px;
+
+    margin-top: 18px;
+
+    background: #526978;
+}
+
+
+/* ========================= */
+/*      LES DEUX TABLEAUX    */
+/* ========================= */
+
+main {
+    position: absolute;
+
+    top: 160px;
+    left: 140px;
+    right: 140px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 80px;
+}
+
+
+/* Sections */
+
+.school-section,
+.diploma-section {
+    width: 47%;
+}
+
+
+/* Titres */
+
+.school-section h2,
+.diploma-section h2 {
+    margin: 0 0 15px 0;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 20px;
+    font-weight: 400;
+
+    color: #C8D3DC;
+}
+
+
+/* ========================= */
+/*          TABLEAUX          */
+/* ========================= */
+
+table {
+    width: 100%;
+
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 11px 14px;
+
+    border: 1px solid #526978;
+
+    text-align: left;
+}
+
+
+/* En-têtes */
+
+th {
+    font-family: "Playfair Display", serif;
+
+    font-size: 15px;
+
+    font-weight: 400;
+
+    color: #C8D3DC;
+
+    background: rgba(82, 105, 120, 0.12);
+}
+
+
+/* Cellules */
+
+td {
+    font-family: "Lora", serif;
+
+    font-size: 14px;
+
+    color: #8296A6;
+
+    transition: 0.3s ease;
+}
+
+
+/* Hover */
+
+tr:hover td {
+    color: #DCE5EB;
+
+    background: rgba(130, 160, 180, 0.06);
+}
+
+
+/* ========================= */
+/*           PHOTOS          */
+/* ========================= */
+
+.schools-images {
+    position: absolute;
+
+    left: 50%;
+
+    top: 400px;
+
+    transform: translateX(-50%);
+
+    display: flex;
+
+    justify-content: center;
+    align-items: flex-start;
+
+    gap: 55px;
+
+    width: 650px;
+}
+
+
+/* Bloc */
+
+.school-image {
+    text-align: center;
+}
+
+
+/* Images */
+
+.school-image img {
+    width: 280px;
+    height: 165px;
+
+    object-fit: cover;
+
+    border: 1px solid #526978;
+
+    transition: 0.3s ease;
+}
+
+
+/* Hover */
+
+.school-image img:hover {
+    border-color: #C7D5DE;
+
+    box-shadow:
+        0 0 7px rgba(190, 210, 220, 0.35),
+        0 0 15px rgba(110, 145, 165, 0.25);
+}
+
+
+/* Nom */
+
+.school-image p {
+    margin-top: 7px;
+
+    font-family: "Lora", serif;
+
+    font-size: 12px;
+
+    color: #718697;
+}
+
+
+/* ========================= */
+/*      CONTACT RAPIDE       */
+/* ========================= */
+
+.quick-contact {
+    position: absolute;
+
+    right: 115px;
+
+    bottom: 70px;
+
+    display: flex;
+
+    gap: 10px;
+}
+
+
+/* ========================= */
+/*       CARRES CONTACT      */
+/* ========================= */
+
+.contact-box {
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #526978;
+
+    background: transparent;
+
+    color: #8296A6;
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+
+/* Icônes */
+
+.contact-box i {
+    font-size: 18px;
+
+    color: #8296A6;
+
+    transition: 0.3s ease;
+}
+
+
+/* Hover */
+
+.contact-box:hover {
+    border-color: #C7D5DE;
+
+    box-shadow:
+        0 0 7px rgba(190, 210, 220, 0.35),
+        0 0 15px rgba(110, 145, 165, 0.25);
+
+    transform: translateY(-2px);
+}
+
+.contact-box:hover i {
+    color: #E1E8ED;
+
+    text-shadow:
+        0 0 6px rgba(200, 220, 230, 0.45),
+        0 0 14px rgba(120, 155, 175, 0.25);
+}
+
+
+/* ========================= */
+/*        NAVIGATION         */
+/* ========================= */
+
+.navigation {
+    position: absolute;
+
+    left: 140px;
+    right: 115px;
+
+    bottom: 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+}
+
+
+/* ========================= */
+/*     PRECEDENT / SUIVANT   */
+/* ========================= */
+
+.previous,
+.next {
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-family: "Lora", serif;
+
+    font-size: 28px;
+
+    color: #8296A6;
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+
+/* Hover */
+
+.previous:hover,
+.next:hover {
+    color: #E1E8ED;
+
+    text-shadow:
+        0 0 6px rgba(200, 220, 230, 0.45),
+        0 0 14px rgba(120, 155, 175, 0.25);
+
+    transform: scale(1.12);
+}
+
+
+/* ========================= */
+/*           ACCUEIL         */
+/* ========================= */
+
+.home {
+    width: 46px;
+    height: 46px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #526978;
+
+    border-radius: 50%;
+
+    color: #8296A6;
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+
+/* Icône */
+
+.home i {
+    font-size: 18px;
+
+    transition: 0.3s ease;
+}
+
+
+/* Hover */
+
+.home:hover {
+    border-color: #C7D5DE;
+
+    color: #E1E8ED;
+
+    box-shadow:
+        0 0 7px rgba(190, 210, 220, 0.35),
+        0 0 15px rgba(110, 145, 165, 0.25);
+
+    transform: scale(1.08);
+}
+
+.home:hover i {
+    color: #E1E8ED;
+
+    text-shadow:
+        0 0 6px rgba(200, 220, 230, 0.45),
+        0 0 14px rgba(120, 155, 175, 0.25);
+}

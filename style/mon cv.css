@@ -1,0 +1,542 @@
+/* ==================================================
+   PAGE CV - MARIA YOUSSOUFALY
+================================================== */
+
+
+/* =========================
+   STYLE GÉNÉRAL
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+
+    background: #071525;
+    color: white;
+
+    font-family: "Lora", serif;
+
+    position: relative;
+}
+
+
+/* =========================
+   EN-TÊTE
+========================= */
+
+.header {
+    text-align: center;
+
+    padding-top: 35px;
+    padding-bottom: 30px;
+}
+
+
+/* M.Y */
+
+.logo {
+    font-family: "Brush Script MT", cursive;
+
+    font-size: 65px;
+    font-weight: normal;
+
+    line-height: 1;
+
+    margin-bottom: 10px;
+
+    color: white;
+
+    transition: 0.3s;
+}
+
+.logo:hover {
+    text-shadow:
+        0 0 8px rgba(255, 255, 255, 0.5),
+        0 0 18px rgba(160, 185, 210, 0.4);
+}
+
+
+/* MON CV */
+
+.header h1 {
+    margin: 0;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 38px;
+    font-weight: 600;
+
+    letter-spacing: 2px;
+}
+
+
+/* =========================
+   CONTENEUR DU CV
+========================= */
+
+.cv {
+    width: 88%;
+    max-width: 1100px;
+
+    margin: 0 auto 45px;
+
+    display: grid;
+
+    grid-template-columns: 32% 68%;
+
+    background: #f4f3ef;
+
+    color: #1b1b1b;
+
+    box-shadow:
+        0 8px 35px rgba(0, 0, 0, 0.35);
+
+    overflow: hidden;
+}
+
+
+/* =========================
+   PARTIE GAUCHE
+========================= */
+
+.gauche {
+    background: #172b3e;
+
+    color: white;
+
+    padding: 42px 32px;
+}
+
+
+/* Nom */
+
+.gauche h2 {
+    margin: 0;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 25px;
+
+    line-height: 1.3;
+
+    letter-spacing: 1px;
+}
+
+
+/* Statut */
+
+.statut {
+    margin-top: 8px;
+    margin-bottom: 38px;
+
+    font-size: 14px;
+
+    color: #d7e0e8;
+}
+
+
+/* Titres gauche */
+
+.gauche h3 {
+    margin-top: 32px;
+    margin-bottom: 18px;
+
+    padding-bottom: 8px;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 16px;
+
+    letter-spacing: 2px;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+
+/* Textes */
+
+.gauche p {
+    margin: 10px 0;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+}
+
+
+/* Liens */
+
+.gauche a {
+    color: white;
+
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.gauche a:hover {
+    color: #b9c9d8;
+}
+
+
+/* Listes */
+
+.gauche ul {
+    margin: 0;
+
+    padding-left: 18px;
+}
+
+.gauche li {
+    margin-bottom: 11px;
+
+    font-size: 13px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================
+   PARTIE DROITE
+========================= */
+
+.droite {
+    padding: 45px 50px;
+
+    background: #f4f3ef;
+}
+
+
+/* Sections */
+
+.droite section {
+    margin-bottom: 38px;
+}
+
+
+/* Titres */
+
+.droite h2 {
+    margin: 0 0 22px;
+
+    padding-bottom: 9px;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 21px;
+
+    font-weight: 600;
+
+    letter-spacing: 2px;
+
+    color: #172b3e;
+
+    border-bottom: 2px solid #172b3e;
+}
+
+
+/* Texte */
+
+.droite p {
+    margin: 7px 0;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================
+   ÉDUCATION / EXPÉRIENCES
+========================= */
+
+.experience {
+    display: grid;
+
+    grid-template-columns: 115px 1fr;
+
+    gap: 20px;
+
+    margin-bottom: 28px;
+}
+
+
+/* Date */
+
+.experience > span {
+    font-family: "Lora", serif;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    color: #647687;
+
+    padding-top: 3px;
+}
+
+
+/* Sous-titres */
+
+.experience h4 {
+    margin: 0 0 7px;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    color: #172b3e;
+}
+
+
+/* =========================
+   BOUTON TÉLÉCHARGER
+========================= */
+
+.telechargement {
+    text-align: center;
+
+    margin: 35px 0 45px;
+}
+
+.telechargement a {
+    text-decoration: none;
+}
+
+.telechargement button {
+    padding: 13px 30px;
+
+    background: #172b3e;
+
+    color: white;
+
+    border: 1px solid #91a0ad;
+
+    border-radius: 2px;
+
+    font-family: "Lora", serif;
+
+    font-size: 14px;
+
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        box-shadow 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+/* Effet lumineux */
+
+.telechargement button:hover {
+    background: #263f57;
+
+    box-shadow:
+        0 0 8px rgba(210, 225, 240, 0.55),
+        0 0 20px rgba(150, 180, 210, 0.35),
+        0 0 35px rgba(120, 160, 200, 0.15);
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   CONTACT RAPIDE
+========================= */
+
+.quick-contact {
+    position: absolute;
+
+    right: 115px;
+
+    bottom: 20px;
+
+    display: flex;
+
+    gap: 10px;
+}
+
+
+/* =========================
+   CARRES CONTACT
+========================= */
+
+.contact-box {
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border: 1px solid #526978;
+
+    background: transparent;
+
+    color: #8296A6;
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+
+/* Icônes */
+
+.contact-box i {
+    font-size: 18px;
+
+    color: #8296A6;
+
+    transition: 0.3s ease;
+}
+
+
+/* Hover */
+
+.contact-box:hover {
+    border-color: #C7D5DE;
+
+    box-shadow:
+        0 0 7px rgba(190, 210, 220, 0.35),
+        0 0 15px rgba(110, 145, 165, 0.25);
+
+    transform: translateY(-2px);
+}
+
+.contact-box:hover i {
+    color: #E1E8ED;
+
+    text-shadow:
+        0 0 6px rgba(200, 220, 230, 0.45),
+        0 0 14px rgba(120, 155, 175, 0.25);
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.navigation {
+    position: absolute;
+
+    left: 140px;
+
+    right: 115px;
+
+    bottom: -65px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+}
+
+
+/* =========================
+   PRECEDENT / SUIVANT
+========================= */
+
+.previous,
+.next {
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-family: "Lora", serif;
+
+    font-size: 28px;
+
+    color: #8296A6;
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+
+/* Hover */
+
+.previous:hover,
+.next:hover {
+    color: #E1E8ED;
+
+    text-shadow:
+        0 0 6px rgba(200, 220, 230, 0.45),
+        0 0 14px rgba(120, 155, 175, 0.25);
+
+    transform: scale(1.12);
+}
+
+
+/* =========================
+   ACCUEIL
+========================= */
+
+.home {
+    width: 46px;
+    height: 46px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border: 1px solid #526978;
+
+    border-radius: 50%;
+
+    color: #8296A6;
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+
+/* Icône */
+
+.home i {
+    font-size: 18px;
+
+    transition: 0.3s ease;
+}
+
+
+/* Hover */
+
+.home:hover {
+    border-color: #C7D5DE;
+
+    color: #E1E8ED;
+
+    box-shadow:
+        0 0 7px rgba(190, 210, 220, 0.35),
+        0 0 15px rgba(110, 145, 165, 0.25);
+
+    transform: scale(1.08);
+}
+
+.home:hover i {
+    color: #E1E8ED;
+
+    text-shadow:
+        0 0 6px rgba(200, 220, 230, 0.45),
+        0 0 14px rgba(120, 155, 175, 0.25);
+}

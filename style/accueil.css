@@ -1,0 +1,294 @@
+/* ========================= */
+/*       PAGE GENERALE       */
+/* ========================= */
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    background: #0A1622;
+    color: #C5D0D9;
+
+    font-family: "Lora", serif;
+}
+
+
+/* ========================= */
+/*            M.Y            */
+/* ========================= */
+
+.logo {
+    position: absolute;
+
+    top: 42px;
+    right: 75px;
+}
+
+.logo p {
+    margin: 0;
+
+    font-family: "Brush Script MT", cursive;
+
+    font-size: 58px;
+    font-style: italic;
+
+    color: #AEBCC7;
+
+    line-height: 0.8;
+
+    transition: 0.3s ease;
+}
+
+
+/* Le Y descend */
+
+.logo p span {
+    position: relative;
+    top: 12px;
+}
+
+
+/* Effet lumineux */
+
+.logo p:hover {
+    color: #E1E8ED;
+
+    text-shadow:
+        0 0 6px rgba(190, 210, 220, 0.5),
+        0 0 15px rgba(130, 160, 180, 0.25);
+}
+
+
+/* ========================= */
+/*        PRESENTATION       */
+/* ========================= */
+
+header {
+    position: absolute;
+
+    top: 150px;
+    left: 140px;
+}
+
+header h1 {
+    margin: 0;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 30px;
+    font-weight: 400;
+
+    letter-spacing: 0.3px;
+
+    color: #C8D3DC;
+}
+
+header p {
+    margin-top: 8px;
+
+    font-family: "Lora", serif;
+
+    font-size: 15px;
+
+    color: #8296A6;
+}
+
+
+/* ========================= */
+/*          NAVIGATION       */
+/* ========================= */
+
+nav {
+    position: absolute;
+
+    top: 245px;
+    left: 140px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 19px;
+}
+
+nav a {
+    position: relative;
+
+    width: fit-content;
+
+    font-family: "Lora", serif;
+
+    font-size: 16px;
+
+    color: #7F93A3;
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+
+/* Petit tiret */
+
+nav a::before {
+    content: "—";
+
+    margin-right: 10px;
+
+    color: #566C7C;
+
+    transition: 0.3s ease;
+}
+
+
+/* Hover */
+
+nav a:hover {
+    font-size: 20px;
+
+    color: #DCE5EB;
+
+    text-shadow:
+        0 0 6px rgba(200, 220, 230, 0.45),
+        0 0 14px rgba(120, 155, 175, 0.25);
+}
+
+nav a:hover::before {
+    color: #DCE5EB;
+
+    text-shadow:
+        0 0 6px rgba(200, 220, 230, 0.45);
+}
+
+
+/* ========================= */
+/*        COORDONNEES        */
+/* ========================= */
+
+.contact {
+    position: absolute;
+
+    top: 245px;
+    right: 115px;
+
+    width: 380px;
+}
+
+.contact h2 {
+    margin: 0 0 25px 0;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 19px;
+    font-weight: 400;
+
+    color: #C8D3DC;
+}
+
+.contact > a {
+    display: block;
+
+    margin-bottom: 16px;
+
+    font-family: "Lora", serif;
+
+    font-size: 15px;
+
+    color: #8296A6;
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+.contact > a:hover {
+    color: #DCE5EB;
+
+    text-shadow:
+        0 0 6px rgba(200, 220, 230, 0.4);
+}
+
+
+/* ========================= */
+/*       RESEAUX SOCIAUX     */
+/* ========================= */
+
+.socials {
+    display: flex;
+
+    gap: 25px;
+
+    margin-top: 30px;
+}
+
+.social {
+    text-align: center;
+}
+
+
+/* ========================= */
+/*          CARRES           */
+/* ========================= */
+
+.social-box {
+    width: 55px;
+    height: 55px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #526978;
+
+    background: transparent;
+
+    transition: 0.3s ease;
+}
+
+
+/* Logos Font Awesome */
+
+.social-box i {
+    font-size: 24px;
+
+    color: #8296A6;
+
+    transition: 0.3s ease;
+}
+
+
+/* ========================= */
+/*           HOVER           */
+/* ========================= */
+
+.social-box:hover {
+    border-color: #C7D5DE;
+
+    box-shadow:
+        0 0 7px rgba(190, 210, 220, 0.35),
+        0 0 15px rgba(110, 145, 165, 0.25);
+}
+
+.social-box:hover i {
+    color: #E1E8ED;
+
+    text-shadow:
+        0 0 6px rgba(200, 220, 230, 0.45),
+        0 0 14px rgba(120, 155, 175, 0.25);
+}
+
+
+/* ========================= */
+/*       NOM DES RESEAUX     */
+/* ========================= */
+
+.social p {
+    margin-top: 8px;
+
+    font-family: "Lora", serif;
+
+    font-size: 12px;
+
+    color: #718697;
+}

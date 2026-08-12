@@ -1,0 +1,379 @@
+/* ==================================================
+   PAGE MUSIQUES - MARIA YOUSSOUFALY
+   ================================================== */
+
+
+/* =========================
+   STYLE GÉNÉRAL
+   ========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0 0 130px 0;
+
+    background: #071525;
+    color: white;
+
+    font-family: "Lora", serif;
+
+    position: relative;
+}
+
+
+/* =========================
+   EN-TÊTE
+   ========================= */
+
+.header {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 35px 70px 25px;
+}
+
+
+/* Titre */
+
+.header h1 {
+    margin: 0;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 30px;
+    font-weight: 600;
+
+    letter-spacing: 1px;
+}
+
+
+/* =========================
+   M.Y
+   ========================= */
+
+.logo {
+    font-family: "Brush Script MT", cursive;
+
+    font-size: 65px;
+    font-weight: normal;
+
+    line-height: 1;
+
+    color: white;
+
+    transition: 0.3s;
+}
+
+
+.logo:hover {
+    text-shadow:
+        0 0 8px rgba(255, 255, 255, 0.5),
+        0 0 18px rgba(160, 185, 210, 0.4);
+}
+
+
+/* =========================
+   LIGNE
+   ========================= */
+
+hr {
+    width: 90%;
+
+    margin: 0 auto;
+
+    border: none;
+
+    border-top: 1px solid #526978;
+}
+
+
+/* ==================================================
+   MUSIQUES
+   ================================================== */
+
+.musiques {
+    width: 98%;
+    max-width: 1400px;
+
+    margin: 70px auto 50px;
+
+    display: grid;
+
+    grid-template-columns: 1.1fr 1.3fr 1.1fr;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+
+/* =========================
+   BLOCS VIDÉOS
+   ========================= */
+
+.video-card {
+    text-align: center;
+}
+
+
+/* =========================
+   VIDÉOS
+   ========================= */
+
+.video-card video {
+    display: block;
+
+    width: 100%;
+
+    height: 270px;
+
+    object-fit: cover;
+
+    border: 1px solid #526978;
+
+    background: #000;
+
+    transition: 0.3s ease;
+}
+
+
+/* Vidéo du milieu un peu plus grande */
+
+.video-center video {
+    height: 320px;
+}
+
+
+/* =========================
+   EFFET LUMINEUX
+   ========================= */
+
+.video-card video:hover {
+    border-color: #C7D5DE;
+
+    box-shadow:
+        0 0 8px rgba(190, 210, 220, 0.35),
+        0 0 20px rgba(110, 145, 165, 0.25);
+}
+
+
+/* =========================
+   NOMS DES MUSIQUES
+   ========================= */
+
+.video-card p {
+    margin-top: 15px;
+
+    font-family: "Lora", serif;
+
+    font-size: 14px;
+
+    color: #d7e0e8;
+}
+
+
+/* ==================================================
+   RÉSEAUX + CONTACT
+   ================================================== */
+
+.quick-contact {
+    position: absolute;
+
+    right: 115px;
+
+    bottom: 45px;
+
+    display: flex;
+
+    gap: 10px;
+}
+
+
+/* =========================
+   CARRES CONTACT
+   ========================= */
+
+.contact-box {
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #526978;
+
+    background: transparent;
+
+    color: #8296A6;
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+
+/* =========================
+   ICÔNES
+   ========================= */
+
+.contact-box i {
+    font-size: 18px;
+
+    color: #8296A6;
+
+    transition: 0.3s ease;
+}
+
+
+/* =========================
+   HOVER CONTACT
+   ========================= */
+
+.contact-box:hover {
+    border-color: #C7D5DE;
+
+    box-shadow:
+        0 0 7px rgba(190, 210, 220, 0.35),
+        0 0 15px rgba(110, 145, 165, 0.25);
+
+    transform: translateY(-2px);
+}
+
+
+.contact-box:hover i {
+    color: #E1E8ED;
+
+    text-shadow:
+        0 0 6px rgba(200, 220, 230, 0.45),
+        0 0 14px rgba(120, 155, 175, 0.25);
+}
+
+
+/* ==================================================
+   NAVIGATION
+   ================================================== */
+
+.navigation {
+    position: absolute;
+
+    left: 140px;
+
+    right: 115px;
+
+    bottom: -65px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+}
+
+
+/* =========================
+   FLÈCHE PRÉCÉDENT / SUIVANT
+   ========================= */
+
+.previous,
+.next {
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-family: "Lora", serif;
+
+    font-size: 28px;
+
+    color: #8296A6;
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+
+/* =========================
+   HOVER FLÈCHES
+   ========================= */
+
+.previous:hover,
+.next:hover {
+    color: #E1E8ED;
+
+    text-shadow:
+        0 0 6px rgba(200, 220, 230, 0.45),
+        0 0 14px rgba(120, 155, 175, 0.25);
+
+    transform: scale(1.12);
+}
+
+
+/* ==================================================
+   ACCUEIL
+   ================================================== */
+
+.home {
+    width: 46px;
+    height: 46px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #526978;
+
+    border-radius: 50%;
+
+    color: #8296A6;
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+
+/* Icône accueil */
+
+.home i {
+    font-size: 18px;
+
+    transition: 0.3s ease;
+}
+
+
+/* =========================
+   HOVER ACCUEIL
+   ========================= */
+
+.home:hover {
+    border-color: #C7D5DE;
+
+    color: #E1E8ED;
+
+    box-shadow:
+        0 0 7px rgba(190, 210, 220, 0.35),
+        0 0 15px rgba(110, 145, 165, 0.25);
+
+    transform: scale(1.08);
+}
+
+
+.home:hover i {
+    color: #E1E8ED;
+
+    text-shadow:
+        0 0 6px rgba(200, 220, 230, 0.45),
+        0 0 14px rgba(120, 155, 175, 0.25);
+}
